@@ -1,6 +1,6 @@
 # A Discord Bot
 
-This is a python project.
+This is a python discord.py project.
 
 ## Let's get started
 
